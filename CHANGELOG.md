@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file.
 
+## v0.25.0 - 2026-11-30
+
+### Highlights
+
+* Update `bgpkit-parser` to v0.25.0. The release replaces the record-framing core: a full-table
+  element count on an rrc00 RIB drops from 39.8 s to 2.3 s, and borrowed element views remove the
+  per-record attribute copies on the RIB path. Python callers see the same API and the same
+  elements, faster.
+* The element fixes from the 0.25 line are included: duplicate path attributes resolve first-wins on
+  every element path exactly as the accessors do, `AGGREGATOR` and `AS4_AGGREGATOR` decode at their
+  own width, TABLE_DUMP v1 elements merge `AS4_PATH` while keeping the confederation segments RFC
+  6793 requires, and a truncated attribute no longer satisfies the mandatory-attribute check.
+* BMP version 4 peers keep their ADD-PATH state, and the BMP session key includes the peer type.
+
 ## v0.24.0 - 2026-11-06
 
 ### Highlights
