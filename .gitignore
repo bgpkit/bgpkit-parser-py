@@ -21,3 +21,6 @@ cache
 .pypirc
 __pycache__/
 *.py[cod]
+
+# maturin build output
+/dist/
