@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## v0.26.0 - 2026-12-23
+
+### Highlights
+
+* Update `bgpkit-parser` to v0.26.0. The 0.26 line adds the RFC conformance validation warnings (RFC 7606/7607/7911/9234/4760/8950), zero-length attribute and typed attribute flag validation, RFC 10093 NHC attribute, RFC 9687 Send Hold Timer error, RFC 10085 FlowSpec redirect-to-IP and the corrected RFC 8955 FlowSpec encodings, RFC 7854 BMP framing fixes, and jiff-based timestamp parsing. The Python API is unchanged.
+
 ## v0.25.0 - 2026-11-30
 
 ### Highlights
